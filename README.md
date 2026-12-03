@@ -9,6 +9,11 @@ A collection of agent skills that Hypercape uses at work, published for anyone t
 | 스킬 | 하는 일 |
 |---|---|
 | [document-design](skills/document-design/SKILL.md) | 새 문서를 흑백, Helvetica, 간결한 인쇄물 느낌, 합니다체로 만듭니다. 참고 문서를 올리면 그 문서의 여백, 글자 크기, 제목, 표, 페이지 구성을 새 문서에 적용합니다. |
+| [source-verified-notes](skills/source-verified-notes/SKILL.md) | 지식 저장소에 전해 들은 사실을 기록하기 전에 원본에서 직접 확인한 것만 남깁니다. 계속 바뀌는 값은 저장하지 않고 확인 경로만 적습니다. |
+| [launch-evidence-timeline](skills/launch-evidence-timeline/SKILL.md) | 파트너나 판매 채널의 첫 접촉부터 공개 오픈까지를 날짜마다 원문 링크가 붙은 연표 발표자료로 만듭니다. 확인하지 못한 시점은 미확인으로 남깁니다. |
+| [work-handoff-brief](skills/work-handoff-brief/SKILL.md) | 내 담당이 아닌 일을 맞는 담당자에게 넘길 때 목표, 범위, 하지 말 것, 자료 위치, 끝났다고 볼 증거를 한 메시지에 적고 끝까지 추적합니다. |
+| [change-review-report](skills/change-review-report/SKILL.md) | 변경 요청을 고정된 시점에서 검토해 판정과 근거를 보고합니다. 직접 확인한 것과 작성자 보고에 의존한 것을 구분하고 이전 지적의 해소 여부를 마감합니다. |
+| [customer-inquiry-handoff](skills/customer-inquiry-handoff/SKILL.md) | 고객이나 거래처의 문의를 원문 위치와 확인 질문이 담긴 묶음으로 만들어 담당자에게 넘깁니다. 개인정보와 결제 정보는 옮기지 않고 위치만 알립니다. |
 
 ## 사용법
 
